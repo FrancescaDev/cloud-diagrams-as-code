@@ -46,7 +46,7 @@ def main() -> None:
    # ----- Step 3: Programmatically update the README.md -----
    # Relative link path designed for GitHub Markdown rendering engine
    markdown_link_path = "diagram-png-example/aws_infra_optimized.png"
-   markdown_image_link = f"\n![AWS Architecture Hierarchy] ({markdown_link_path})\n"
+   markdown_image_link = f"\n![AWS Architecture Hierarchy]({markdown_link_path})\n"
 
    if os.path.exists(readme_path):
       with open(readme_path, "r") as f:
