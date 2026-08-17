@@ -1,2 +1,2 @@
 
-![AWS Architecture Hierarchy] (diagram-png-example/aws_infra_optimized.png)
+![AWS Architecture Hierarchy](diagram-png-example/aws_infra_optimized.png)
