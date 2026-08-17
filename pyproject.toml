@@ -1,0 +1,20 @@
+[project]
+name = "cloud-diagrams-as-code"
+version = "0.1.0"
+description = "Cloud diagrams as Code using Python."
+readme = "README.md"
+authors = [
+    { name = "FrancescaDev" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "diagrams>=0.25.1",
+    "pillow>=12.3.0",
+]
+
+[project.scripts]
+aws-diagrams = "cloud_diagrams_as_code:main"
+
+[build-system]
+requires = ["uv_build>=0.12.5,<0.13.0"]
+build-backend = "uv_build"

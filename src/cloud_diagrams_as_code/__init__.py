@@ -1,0 +1,1 @@
+from cloud_diagrams_as_code.generate_diags import main

@@ -1,0 +1,20 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Ignore the local high-res diagrams
+diagram-png/
+
+# Ignore all png files globally 
+# *.png
+
+# EXCEPTION: Allow compressed png's inside the example directory to pass through 
+!diagram-png-example/*.png
+
